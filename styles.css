@@ -338,6 +338,14 @@ video:-webkit-full-screen { object-fit: contain !important; background: #000; tr
   .lb-step[data-step="1"] { right: 16px; }
   .lightbox img { max-height: calc(100vh - 170px); }
 }
+/* Five vertical spec cards: one row on desktop, a swipeable strip below that (no orphan card) */
+.cards-spec { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+@media (max-width: 960px) {
+  .cards-spec { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 12px; scrollbar-width: thin; scrollbar-color: rgba(255,255,255,.25) transparent; }
+  .cards-spec > li { flex: 0 0 31%; scroll-snap-align: start; }
+}
+@media (max-width: 600px) { .cards-spec > li { flex-basis: 58%; } }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }

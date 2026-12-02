@@ -141,6 +141,32 @@ const CASES = [
     portrait: true,
   },
   {
+    slug: "spec-quietwell",
+    title: "No before. No after.",
+    client: "Quietwell", side: "Spec work · fictional brand", year: "2026",
+    metric: "3", metricLabel: "hooks to A/B test",
+    thumb: "spec-quietwell-b", loop: "loop-quietwell",
+    insight: "In GLP-1 ads, the before-and-after is the promise everyone makes and the one regulators are closing in on. The honest ad starts where the person is.",
+    brief: [
+      ["Audience", "US adults who have thought about GLP-1 medication and distrust the ads for it."],
+      ["Insight", "They have tried for years and were promised results every time. A new promise sounds like the old ones."],
+      ["Bet", "Three true moments (food noise, the drawer of things that didn't work, \"eat less, move more\") beat a transformation claim."],
+      ["Measure", "Hook rate by hook, then CTR and cost per started medical intake on the winner."],
+    ],
+    body: [
+      "Spec direct-response ad for a fictional GLP-1 telehealth brand, written for the category's rules. No patients, no doctors on camera, no before-and-after and no promised results: only hands, objects and plain sentences.",
+      "Hook A, food noise: \"11pm. not hungry. still thinking about food.\" Hook B, distrust: \"every 'before and after' i ever believed:\", over a drawer of abandoned products. Hook C, stigma: \"'just eat less, move more' (year 9 of doing exactly that)\".",
+      "The shared body says what the service does in two sentences: a licensed clinician reviews your health history first, and FDA-approved medication only if it's right for you. The close refuses the category's favorite device, \"No before. No after.\", promises the full price up front and carries the risk line.",
+      "Why this way: in late 2025, US state attorneys general pressed Meta over misleading weight-loss drug ads, AI-generated ones among them. So AI builds only the settings here, never a person's result. Stills with Nano Banana Pro, motion with Kling 3.0, sound with ElevenLabs, typography set by hand. Quietwell does not exist.",
+    ],
+    mp4s: [
+      ["spec-quietwell-a", "Hook A: food noise"],
+      ["spec-quietwell-b", "Hook B: distrust"],
+      ["spec-quietwell-c", "Hook C: stigma"],
+    ],
+    portrait: true,
+  },
+  {
     slug: "spec-baldecash",
     title: "Tu talento no necesita historial",
     client: "BaldeCash", side: "Spec work · unsolicited", year: "2026",
@@ -206,6 +232,7 @@ const CASES = [
       "Putting the price up front only worked for mobile plans. The difference was the reference point: someone switching operators compares the full price with their current bill, while an existing customer only weighs what they would add to it.",
       "So the price changed shape with the ask. The full price, kept low, when the ask was to switch. For customers adding a line, two shapes: only the difference, or the combined price of fiber and line. A bundle price with a time frame for Movistar Total. And no price at all when the message was value.",
       "Testing also confirmed that percentage discounts performed better on lower-priced plans and fixed-amount discounts on higher-priced devices, measured on both ad and sales metrics. Designers were briefed with insights rather than raw figures, each piece with one clear objective.",
+      "Three pieces here are the original files. The chip and value ads were rebuilt in high resolution from the originals, and the two discount ads were recreated with illustrative offers to show the formats tested.",
       "Paid social CTR rose by 45% and CPC fell by 30%.",
     ],
     images: [
@@ -214,8 +241,10 @@ const CASES = [
       ["movistar-fiber-plus-mobile", "Complete the bundle: the combined price"],
       ["movistar-total-149", "Bundle: a price with a time frame"],
       ["movistar-total-benefits", "Value: no price at all"],
+      ["movistar-plan-50", "Lower-priced plan: a percentage (recreated)"],
+      ["movistar-device-300", "Device: a fixed amount (recreated)"],
     ],
-    rows: [2, 3],
+    rows: [2, 2, 3],
   },
   {
     slug: "aws-vanishing-emails",
@@ -250,7 +279,7 @@ const CASES = [
 const ORDER = [
   "movistar-creative-excellence", "ucal-differentiators", "ucal-business-school", "ucal-transfers",
   "ucal-ai-production", "reporting-loop", "aws-vanishing-emails",
-  "izipay-heladizimo", "spec-farmersdog", "spec-starface", "spec-liquidiv", "spec-baldecash",
+  "izipay-heladizimo", "spec-quietwell", "spec-farmersdog", "spec-starface", "spec-liquidiv", "spec-baldecash",
 ];
 CASES.sort((a, b) => ORDER.indexOf(a.slug) - ORDER.indexOf(b.slug));
 
@@ -351,6 +380,23 @@ const ES = {
     ],
     mp4Captions: ["Gancho A: el vuelo", "Gancho B: la mañana después", "Gancho C: hot yoga"],
   },
+  "spec-quietwell": {
+    title: "Sin antes. Sin después.", side: "Trabajo especulativo · marca ficticia", metricLabel: "ganchos para prueba A/B",
+    insight: "En los anuncios de GLP-1, el antes y después es la promesa que todos hacen y la que los reguladores están cercando. El anuncio honesto empieza donde está la persona.",
+    brief: [
+      ["Público", "Adultos en EE. UU. que han pensado en un medicamento GLP-1 y desconfían de sus anuncios."],
+      ["Insight", "Llevan años intentándolo y cada vez les prometieron resultados. Una promesa nueva suena igual que las anteriores."],
+      ["Apuesta", "Tres momentos reales (pensar en comida sin hambre, el cajón de lo que no funcionó, el \"come menos y muévete más\") le ganan a una promesa de transformación."],
+      ["Qué medir", "Tasa de gancho por cada uno, luego CTR y costo por evaluación médica iniciada del ganador."],
+    ],
+    body: [
+      "Anuncio especulativo de respuesta directa para una marca ficticia de telemedicina GLP-1, escrito para las reglas de la categoría. Sin pacientes, sin médicos en cámara, sin antes y después y sin resultados prometidos: solo manos, objetos y frases simples.",
+      "Gancho A, pensar en comida sin hambre: \"11pm. not hungry. still thinking about food.\" Gancho B, desconfianza: \"every 'before and after' i ever believed:\", sobre un cajón de productos abandonados. Gancho C, estigma: \"'just eat less, move more' (year 9 of doing exactly that)\".",
+      "El cuerpo común dice qué hace el servicio en dos frases: un profesional de salud licenciado revisa primero tu historial, y medicamento aprobado por la FDA solo si es adecuado para ti. El cierre renuncia al recurso favorito de la categoría, \"No before. No after.\", promete el precio completo desde el inicio y lleva la línea de riesgos.",
+      "Por qué así: a fines de 2025, fiscales generales de varios estados de EE. UU. presionaron a Meta por anuncios engañosos de medicamentos para bajar de peso, entre ellos los generados con IA. Por eso aquí la IA solo construye los escenarios, nunca el resultado de una persona. Imágenes con Nano Banana Pro, movimiento con Kling 3.0, sonido con ElevenLabs y tipografía hecha a mano. Quietwell no existe.",
+    ],
+    mp4Captions: ["Gancho A: pensar en comida", "Gancho B: desconfianza", "Gancho C: estigma"],
+  },
   "spec-baldecash": {
     side: "Trabajo especulativo · sin encargo", metric: "5", metricLabel: "piezas: Reel, carrusel y estático",
     insight: "\"Tengo el talento. Lo que no tengo es historial.\" El banco mide al estudiante por algo que todavía no tuvo oportunidad de construir.",
@@ -393,9 +439,10 @@ const ES = {
       "Poner el precio adelante solo funcionaba en planes móviles. La diferencia era el punto de referencia: quien cambia de operador compara el precio completo con su recibo actual, mientras que un cliente actual solo evalúa cuánto le sumaría.",
       "Entonces el precio cambió de forma según el pedido. El precio completo, bajo, cuando el pedido era cambiarse. Para el cliente que suma una línea, dos formas: solo la diferencia o el precio combinado de fibra y línea. Un precio de paquete con plazo para Movistar Total. Y ningún precio cuando el mensaje era valor.",
       "Las pruebas también confirmaron que los descuentos en porcentaje rendían mejor en planes de menor precio y los descuentos en monto fijo en equipos de mayor precio, medido tanto en métricas de anuncios como de ventas. Los diseñadores recibían briefs con insights en lugar de cifras, y cada pieza tenía un solo objetivo.",
+      "Tres piezas son los archivos originales. Las de chip y de valor se reconstruyeron en alta resolución a partir de las originales, y las dos de descuento se recrearon con ofertas ilustrativas para mostrar los formatos probados.",
       "El CTR en paid social subió 45% y el CPC bajó 30%.",
     ],
-    captions: ["Cambiarse: el precio completo, bajo", "Sumar una línea: solo la diferencia", "Completar el paquete: el precio combinado", "Paquete: un precio con plazo", "Valor: ningún precio"],
+    captions: ["Cambiarse: el precio completo, bajo", "Sumar una línea: solo la diferencia", "Completar el paquete: el precio combinado", "Paquete: un precio con plazo", "Valor: ningún precio", "Plan de menor precio: porcentaje (recreada)", "Equipo: monto fijo (recreada)"],
   },
   "aws-vanishing-emails": {
     side: "Agencia · VML", metric: "Bronce", metricLabel: "Cannes Lions, Innovación",
@@ -516,7 +563,7 @@ function workView() {
       <section class="sec dark">
         <div class="wrap">
           <div class="sec-head"><h2>${T("Spec ads, made with AI", "Anuncios especulativos con IA")}</h2><p>${T("Unsolicited. Each one: a benchmark, a brief and hooks to A/B test.", "Sin encargo. Cada uno: benchmark, brief y ganchos para prueba A/B.")}</p></div>
-          <ul class="cards">${spec.map(specCard).join("")}</ul>
+          <ul class="cards cards-spec">${spec.map(specCard).join("")}</ul>
         </div>
       </section>
 
