@@ -17,10 +17,11 @@ const CASES = [
       "Cost per lead on paid digital fell by 28%.",
     ],
     images: ["ucal-diff-qs-gold", "ucal-diff-transfer-100", "ucal-diff-s650", "ucal-diff-8-of-10", "ucal-diff-63", "ucal-diff-qs-psychology", "ucal-diff-business-leader", "ucal-diff-qs-curriculum"],
+    rows: [2, 3, 3],
   },
   {
     slug: "ucal-business-school",
-    title: "Business School campaign",
+    title: "A Business School campaign, made with AI",
     client: "UCAL", side: "Brand side", year: "2026",
     metric: "+19%", metricLabel: "landing page leads",
     thumb: "ucal-bs-business",
@@ -31,21 +32,23 @@ const CASES = [
       "Leads to the program's landing page grew by 19%.",
     ],
     video: "https://www.youtube-nocookie.com/embed/PTlT4-wcPRw",
-    images: ["ucal-bs-administration", "ucal-bs-business", "ucal-bs-marketing", "ucal-bs-adm-mkt", "ucal-bs-story", "ucal-bs-vertical"],
+    images: ["ucal-bs-business", "ucal-bs-administration", "ucal-bs-story", "ucal-bs-marketing", "ucal-bs-adm-mkt", "ucal-bs-vertical"],
+    rows: [3, 3],
   },
   {
     slug: "ucal-transfers",
-    title: "Transfer students",
+    title: "Two doubts, answered up front",
     client: "UCAL", side: "Brand side", year: "2026",
     metric: "+14%", metricLabel: "landing page leads",
     thumb: "ucal-tr-accounting",
-    insight: "Hit your ceiling as a technician?",
+    insight: "Transfer students hesitate over two things: how many credits will count and how long it will take.",
     body: [
-      "Spoke to technical-degree graduates who had reached a career ceiling, with credit transfer of up to 100% and a bachelor's degree in two more years as the hook.",
+      "Prospects' WhatsApp chats, talks with the sales advisors and a survey showed where technical-degree graduates hesitated. The campaign answered both doubts up front: credit transfer of up to 100% and a bachelor's degree in two more years, under the question \"Hit your ceiling as a technician?\"",
       "Recruited and managed 20 UGC creators, screening profiles for fit with the brand's personality and tone and giving feedback on their content.",
       "Leads to the transfer landing page grew by 14%.",
     ],
-    images: ["ucal-tr-accounting", "ucal-tr-engineering", "ucal-tr-design-1", "ucal-tr-design-2", "ucal-tr-design-3", "ucal-tr-transfer-gown", "ucal-tr-accounting-story"],
+    images: ["ucal-tr-accounting", "ucal-tr-engineering", "ucal-tr-accounting-story", "ucal-tr-design-1", "ucal-tr-transfer-gown", "ucal-tr-design-2", "ucal-tr-design-3"],
+    rows: [3, 2, 2],
   },
   {
     slug: "ucal-ai-production",
@@ -59,6 +62,7 @@ const CASES = [
       "Competitor research was automated with Claude, pulling large volumes of ads from the Meta Ad Library to compare angles and formats before concepting.",
     ],
     images: ["ucal-ai-engineering", "ucal-ai-accounting", "ucal-ai-communication", "ucal-ai-graphic-design", "ucal-ai-interiors", "ucal-ai-cpa-communication", "ucal-ai-cpa-design", "ucal-ai-cpa-interiors", "ucal-ai-film", "ucal-ai-strategist", "ucal-ai-marketing", "ucal-ai-dgp"],
+    rows: [3, 3, 3, 3],
   },
   {
     slug: "spec-farmersdog",
@@ -211,6 +215,7 @@ const CASES = [
       ["movistar-total-149", "Bundle: a price with a time frame"],
       ["movistar-total-benefits", "Value: no price at all"],
     ],
+    rows: [2, 3],
   },
   {
     slug: "aws-vanishing-emails",
@@ -231,15 +236,13 @@ const CASES = [
     title: "Reporting that writes itself",
     client: "UCAL", side: "Brand side", year: "2026",
     metric: "−80%", metricLabel: "hours on paid media reporting",
-    thumb: "loop-reporting",
-    insight: "The slowest part of a creative loop is rarely the creative. It is waiting for someone to put the numbers together.",
+        insight: "The slowest part of a creative loop is rarely the creative. It is waiting for someone to put the numbers together.",
     body: [
       "Paid media reporting for Google and Meta was fully automated with Claude and MCP connectors. Performance data now reaches the team in time to shape the next round of concepts, instead of arriving in a monthly report.",
       "The time that used to go into putting the numbers together now goes into deciding what to test next.",
       "The hours spent on paid media reporting fell by 80%.",
     ],
-    wide: true, tile: true,
-    images: [["loop-reporting", "The automated reporting loop"]],
+    tile: true, flow: true,
   },
 ];
 
@@ -263,7 +266,7 @@ const ES = {
     ],
   },
   "ucal-business-school": {
-    title: "Campaña de la Escuela de Negocios", side: "Lado marca", metricLabel: "leads a la landing",
+    title: "Escuela de Negocios: una campaña hecha con IA", side: "Lado marca", metricLabel: "leads a la landing",
     insight: "Los negocios cambiaron. La forma de enseñarlos también debería cambiar.",
     body: [
       "La primera gran campaña de UCAL producida en cerca de 95% con IA.",
@@ -272,10 +275,10 @@ const ES = {
     ],
   },
   "ucal-transfers": {
-    title: "Traslados", side: "Lado marca", metricLabel: "leads a la landing",
-    insight: "¿Llegaste a tu techo como técnico?",
+    title: "Dos dudas, respondidas de entrada", side: "Lado marca", metricLabel: "leads a la landing",
+    insight: "El postulante de traslado duda por dos cosas: cuántos cursos le van a convalidar y cuánto tiempo le va a tomar.",
     body: [
-      "La campaña le habló a egresados de carreras técnicas que habían llegado a un techo profesional, con la convalidación de hasta el 100% y el título universitario en dos años más como gancho.",
+      "Los chats de WhatsApp de los postulantes, las conversaciones con los asesores de venta y una encuesta mostraron dónde dudaban los egresados de carreras técnicas. La campaña respondió las dos dudas de entrada: convalidación de hasta el 100% de los cursos y el título universitario en dos años más, bajo la pregunta \"¿Llegaste a tu techo siendo técnico?\"",
       "Selección y gestión de 20 creadores UGC, con filtro de perfiles por afinidad con la personalidad y el tono de la marca, y feedback sobre su contenido.",
       "Los leads a la landing de traslados crecieron 14%.",
     ],
@@ -296,7 +299,6 @@ const ES = {
       "El tiempo que antes se iba en juntar los números ahora se va en decidir qué probar después.",
       "Las horas dedicadas a la reportería de pauta bajaron 80%.",
     ],
-    captions: ["El ciclo de reportería automatizado"],
   },
   "spec-farmersdog": {
     title: "La familia come comida de verdad", side: "Trabajo especulativo · sin encargo", metricLabel: "ganchos para prueba A/B",
@@ -416,15 +418,21 @@ function loc(c) {
   if (!es) return c;
   const images = (c.images || []).map((im, i) => (Array.isArray(im) && es.captions?.[i] ? [im[0], es.captions[i]] : im));
   const mp4s = c.mp4s && c.mp4s.map((m, i) => [m[0], es.mp4Captions?.[i] || m[1]]);
-  return { ...c, ...es, images, mp4s, link: c.link ? { ...c.link, label: es.link || c.link.label } : undefined };
+  return { ...c, ...es, images, mp4s };
 }
 
 const app = document.getElementById("app");
+const foot = document.getElementById("footer");
+const NAME = "Sebastian Carrillo Brake";
+const MAIL = "scbrake98@gmail.com";
+const LINKEDIN = "https://www.linkedin.com/in/sebastian-carrillo-brake-a62b37145";
+const CV = "assets/cv-sebastian-carrillo-brake.pdf";
 const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const thumbSrc = (c) => c.thumbUrl || A(c.thumb);
-const cardMedia = (c) => c.tile
-  ? `<span class="card-tile"><b>${esc(c.metric)}</b><small>${esc(c.metricLabel)}</small></span>`
-  : `<img src="${thumbSrc(c)}" alt="" loading="lazy">`;
+const isSpec = (c) => c.slug.startsWith("spec-");
+
+// Width-to-height ratio of a piece, read from its name: Stories are 9:16, feed pieces on portrait cases 4:5, the rest square
+const ratio = (name, c) => (/-(story|vertical)$/.test(name) ? 0.5625 : c.portrait ? 0.8 : 1);
 
 // Muted loop of a spec ad; played only while on screen (see the observer below)
 const loopVideo = (c, eager) =>
@@ -432,7 +440,6 @@ const loopVideo = (c, eager) =>
 
 function workView() {
   const all = CASES.map(loc);
-  const isSpec = (c) => c.slug.startsWith("spec-");
   const real = all.filter((c) => !isSpec(c));
   const spec = all.filter(isSpec);
   const reel = ["spec-farmersdog", "spec-starface", "spec-liquidiv"].map((s) => all.find((c) => c.slug === s));
@@ -440,77 +447,114 @@ function workView() {
   const card = (c) => `
     <li class="card">
       <a href="#/work/${c.slug}">
-        <div class="card-media">${cardMedia(c)}</div>
-        <div class="card-text">
-          <p class="card-metric">${esc(c.metric)}<small>${esc(c.metricLabel)}</small></p>
-          <h3>${esc(c.title)}</h3>
-          <p class="card-meta">${esc(c.client)} · ${esc(c.side)} · ${c.year}</p>
-        </div>
+        <div class="card-media">${c.tile
+          ? `<span class="card-tile"><b>${esc(c.metric)}</b><small>${esc(c.metricLabel)}</small></span>`
+          : `<img src="${thumbSrc(c)}" alt="" loading="lazy">`}</div>
+        <p class="card-metric"><b>${esc(c.metric)}</b><span>${esc(c.metricLabel)}</span></p>
+        <h3>${esc(c.title)}</h3>
+        <p class="card-meta">${esc(c.client)} · ${esc(c.side)} · ${c.year}</p>
       </a>
     </li>`;
   const specCard = (c) => `
     <li class="card card-spec">
       <a href="#/work/${c.slug}">
         <div class="card-media">${loopVideo(c, false)}</div>
-        <div class="card-text">
-          <h3>${esc(c.title)}</h3>
-          <p class="card-meta">${esc(c.client)} · ${esc(c.metric)} ${esc(c.metricLabel)}</p>
-        </div>
+        <h3>${esc(c.title)}</h3>
+        <p class="card-meta">${esc(c.client)} · ${esc(c.metric)} ${esc(c.metricLabel)}</p>
       </a>
     </li>`;
+  const brands = ["Movistar", "izipay", "Santander", "AWS &amp; Slalom", "Cementos Pacasmayo", "Cementos Sol", "Viru", "Kulhaus", "Sublime", "UCAL"];
+  const industries = T(
+    ["Telecom", "Payments", "Banking", "Cloud", "Construction", "Agro-export", "Retail", "Consumer goods", "Education"],
+    ["Telecomunicaciones", "Pagos", "Banca", "Nube", "Construcción", "Agroexportación", "Retail", "Consumo masivo", "Educación"]);
+  const step = (b, p) => `<li><b>${b}</b><p>${p}</p></li>`;
 
   return `
-    <section class="view">
-      <div class="hero hero-split">
-        <div class="hero-copy">
-          <p class="eyebrow">${T("Performance Creative Strategist · Meta, TikTok &amp; Google", "Performance Creative Strategist · Meta, TikTok y Google")}</p>
-          <h1 class="display">${T("Ads that say <em>one thing</em>. And sell it.", "Anuncios que dicen <em>una sola cosa</em>. Y la venden.")}</h1>
-          <p class="hero-lead">${T(
-            "I make ads clearer: one idea that matters to someone who has never heard of the brand, said plainly, then the results decide the next round. Agency side at VML for Movistar and izipay. Brand side at UCAL, leading the campaigns and the agencies.",
-            "Hago anuncios más claros: una idea que le importe a alguien que nunca oyó de la marca, dicha simple, y que los resultados decidan la siguiente ronda. En agencia, en VML, para Movistar e izipay. En marca, en UCAL, a cargo de las campañas y las agencias.")}</p>
-          <div class="actions">
-            <a class="btn btn-primary" href="#cases" data-scroll="cases">${T("See the work ↓", "Ver el trabajo ↓")}</a>
-            <a class="btn btn-ghost" href="assets/cv-sebastian-carrillo-brake.pdf" target="_blank" rel="noopener">${T("Download CV", "Descargar CV")}</a>
-            <a class="btn btn-ghost" href="https://www.linkedin.com/in/sebastian-carrillo-brake-a62b37145" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <div class="view">
+      <section class="hero dark">
+        <div class="wrap">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <p class="eyebrow">${T("Performance Creative Strategist · Meta, TikTok &amp; Google", "Performance Creative Strategist · Meta, TikTok y Google")}</p>
+              <h1 class="display">${T("Ads that say <span class=nb><em>one thing</em>.</span> And sell it.", "Anuncios que dicen <span class=nb><em>una sola cosa</em>.</span> Y la venden.")}</h1>
+              <p class="hero-lead">${T(
+                "One idea that matters to someone who has never heard of the brand, said plainly. Then the results decide the next round. Agency side at VML for Movistar and izipay. Brand side at UCAL, leading the campaigns and the agencies.",
+                "Una idea que le importe a alguien que nunca oyó de la marca, dicha simple. Después, los resultados deciden la siguiente ronda. En agencia, en VML, para Movistar e izipay. En marca, en UCAL, a cargo de las campañas y las agencias.")}</p>
+              <div class="actions">
+                <a class="btn btn-primary" href="#cases" data-scroll="cases">${T("See the work", "Ver el trabajo")} <span aria-hidden="true">↓</span></a>
+                <a class="btn btn-ghost" href="${CV}" target="_blank" rel="noopener">${T("Download CV", "Descargar CV")}</a>
+                <a class="btn btn-ghost" href="${LINKEDIN}" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <div class="reel" aria-label="${T("Spec ads", "Anuncios especulativos")}">
+              ${reel.map((c) => `<a class="phone" href="#/work/${c.slug}">${loopVideo(c, true)}<span>${esc(c.client)}</span></a>`).join("")}
+            </div>
           </div>
+          <dl class="stats">
+            <div class="stat"><dt>CTR, Movistar</dt><dd>+45%</dd></div>
+            <div class="stat"><dt>${T("Cost per lead, izipay", "Costo por lead, izipay")}</dt><dd>−40%</dd></div>
+            <div class="stat"><dt>${T("Cost per lead, UCAL", "Costo por lead, UCAL")}</dt><dd>−28%</dd></div>
+            <div class="stat"><dt>${T("Cannes Lions, Innovation", "Cannes Lions, Innovación")}</dt><dd>${T("Bronze", "Bronce")}</dd></div>
+          </dl>
         </div>
-        <div class="reel" aria-label="${T("Spec ads", "Anuncios especulativos")}">
-          ${reel.map((c) => `<a class="phone" href="#/work/${c.slug}">${loopVideo(c, true)}<span>${esc(c.client)}</span></a>`).join("")}
-        </div>
-      </div>
-      <div class="stats">
-        <div class="stat"><b>+45%</b><span>CTR, Movistar</span></div>
-        <div class="stat"><b>−40%</b><span>${T("Cost per lead, izipay", "Costo por lead, izipay")}</span></div>
-        <div class="stat"><b>−28%</b><span>${T("Cost per lead, UCAL", "Costo por lead, UCAL")}</span></div>
-        <div class="stat"><b>${T("Bronze", "Bronce")}</b><span>${T("Cannes Lions, Innovation", "Cannes Lions, Innovación")}</span></div>
-      </div>
-      <div class="brands"><span>${T("Brands", "Marcas")}</span><ul>${["Movistar", "izipay", "Santander", "AWS &amp; Slalom", "Cementos Pacasmayo", "Cementos Sol", "Viru", "Kulhaus", "Sublime", "UCAL"].map((b) => `<li>${b}</li>`).join("")}</ul></div>
-      <div class="brands"><span>${T("Industries", "Industrias")}</span><p class="industries">${T("Telecom · Payments · Banking · Cloud · Construction · Agro-export · Retail · Consumer goods · Education", "Telecomunicaciones · Pagos · Banca · Nube · Construcción · Agroexportación · Retail · Consumo masivo · Educación")}</p></div>
-
-      <div class="section-head" id="cases"><h2>${T("Selected work", "Trabajo seleccionado")}</h2><span>${real.length} ${T("cases with results", "casos con resultados")}</span></div>
-      <ul class="cards">${real.map(card).join("")}</ul>
-
-      <div class="section-head"><h2>${T("Spec ads, made with AI", "Anuncios especulativos con IA")}</h2><span>${T("Unsolicited · benchmark, brief and hooks to A/B test", "Sin encargo · benchmark, brief y ganchos para prueba A/B")}</span></div>
-      <ul class="cards cards-spec">${spec.map(specCard).join("")}</ul>
-
-      <section class="process" aria-label="${T("How the work gets done", "Cómo se hace el trabajo")}">
-        <div class="section-head"><h2>${T("How I work", "Cómo trabajo")}</h2><span>${T("The loop behind every case", "El ciclo detrás de cada caso")}</span></div>
-        <ol class="steps">
-          <li><b>${T("Read the data", "Leer los datos")}</b><p>${T(
-            "CTR, CPC, cost per lead and sales across Meta, TikTok and Google. KPI reporting automated with Claude, so decisions never wait for a monthly report.",
-            "CTR, CPC, costo por lead y ventas en Meta, TikTok y Google. Reportes de KPIs automatizados con Claude, para que las decisiones no esperen un reporte mensual.")}</p></li>
-          <li><b>${T("Find the angle", "Encontrar el ángulo")}</b><p>${T(
-            "Competitor ads pulled at scale from the Meta Ad Library, social listening and one hypothesis per product and audience.",
-            "Anuncios de la competencia extraídos a escala de la Biblioteca de anuncios de Meta, social listening y una hipótesis por producto y audiencia.")}</p></li>
-          <li><b>${T("Brief and produce", "Briefear y producir")}</b><p>${T(
-            "Briefs built on insights designers can act on, and prompt templates by product that ship up to 10 variations a day.",
-            "Briefs con insights que el equipo de diseño puede ejecutar, y plantillas de prompts por producto que entregan hasta 10 variaciones al día.")}</p></li>
-          <li><b>${T("Test and iterate", "Probar e iterar")}</b><p>${T(
-            "Keep the winners, change one variable at a time (hook, copy, type, layout) and start the next round.",
-            "Se quedan los ganadores, se cambia una variable a la vez (gancho, copy, tipografía, layout) y empieza la siguiente ronda.")}</p></li>
-        </ol>
       </section>
-    </section>`;
+
+      <section class="trust" aria-label="${T("Brands and industries", "Marcas e industrias")}">
+        <div class="wrap trust-grid">
+          <div><h2 class="label">${T("Brands", "Marcas")}</h2><ul>${brands.map((b) => `<li>${b}</li>`).join("")}</ul></div>
+          <div><h2 class="label">${T("Industries", "Industrias")}</h2><ul>${industries.map((b) => `<li>${b}</li>`).join("")}</ul></div>
+        </div>
+      </section>
+
+      <section class="sec" id="cases">
+        <div class="wrap">
+          <div class="sec-head"><h2>${T("Selected work", "Trabajo seleccionado")}</h2><p>${real.length} ${T("cases · results first", "casos · primero los resultados")}</p></div>
+          <ul class="cards">${real.map(card).join("")}</ul>
+        </div>
+      </section>
+
+      <section class="sec dark">
+        <div class="wrap">
+          <div class="sec-head"><h2>${T("Spec ads, made with AI", "Anuncios especulativos con IA")}</h2><p>${T("Unsolicited. Each one: a benchmark, a brief and hooks to A/B test.", "Sin encargo. Cada uno: benchmark, brief y ganchos para prueba A/B.")}</p></div>
+          <ul class="cards">${spec.map(specCard).join("")}</ul>
+        </div>
+      </section>
+
+      <section class="sec" aria-label="${T("How the work gets done", "Cómo se hace el trabajo")}">
+        <div class="wrap">
+          <div class="sec-head"><h2>${T("How I work", "Cómo trabajo")}</h2><p>${T("The loop behind every case", "El ciclo detrás de cada caso")}</p></div>
+          <ol class="steps">
+            ${step(T("Read the data", "Leer los datos"), T(
+              "CTR, CPC, cost per lead and sales across Meta, TikTok and Google. KPI reporting automated with Claude, so decisions never wait for a monthly report.",
+              "CTR, CPC, costo por lead y ventas en Meta, TikTok y Google. Reportes de KPIs automatizados con Claude, para que las decisiones no esperen un reporte mensual."))}
+            ${step(T("Find the angle", "Encontrar el ángulo"), T(
+              "Competitor ads pulled at scale from the Meta Ad Library, social listening and one hypothesis per product and audience.",
+              "Anuncios de la competencia extraídos a escala de la Biblioteca de anuncios de Meta, social listening y una hipótesis por producto y audiencia."))}
+            ${step(T("Brief and produce", "Briefear y producir"), T(
+              "Briefs built on insights designers can act on, and prompt templates by product that ship up to 10 variations a day.",
+              "Briefs con insights que el equipo de diseño puede ejecutar, y plantillas de prompts por producto que entregan hasta 10 variaciones al día."))}
+            ${step(T("Test and iterate", "Probar e iterar"), T(
+              "Keep the winners, change one variable at a time (hook, copy, type, layout) and start the next round.",
+              "Se quedan los ganadores, se cambia una variable a la vez (gancho, copy, tipografía, layout) y empieza la siguiente ronda."))}
+          </ol>
+        </div>
+      </section>
+    </div>`;
+}
+
+// The automated reporting loop, drawn in HTML so it follows the language and the screen
+function flowDiagram() {
+  const box = (cls, small, b, p) => `<li class="flow-box${cls}"><small>${small}</small><b>${b}</b><p>${p}</p></li>`;
+  return `
+    <figure class="flow">
+      <ol>
+        <li class="flow-src"><span>Meta Ads</span><span>Google Ads</span></li>
+        ${box(" is-dark", T("Automated", "Automatizado"), T("Claude + MCP connectors", "Claude + conectores MCP"), T("Pull the numbers from both platforms", "Traen los números de ambas plataformas"))}
+        ${box("", T("Ready to read", "Listo para leer"), T("One report for the team", "Un solo reporte para el equipo"), T("Winners, losers and what changed", "Qué ganó, qué perdió y qué cambió"))}
+        ${box("", T("Decision", "Decisión"), T("Next round of concepts", "Siguiente ronda de conceptos"), T("Keep, cut or iterate", "Mantener, cortar o iterar"))}
+      </ol>
+      <figcaption>${T("<b>New ads go live</b> and the loop starts again, without waiting for a monthly report.", "<b>Los anuncios nuevos salen</b> y el ciclo empieza otra vez, sin esperar un reporte mensual.")}</figcaption>
+    </figure>`;
 }
 
 function caseView(slug) {
@@ -518,156 +562,201 @@ function caseView(slug) {
   if (i < 0) return workView();
   const c = loc(CASES[i]);
   const next = loc(CASES[(i + 1) % CASES.length]);
-  const spec = c.slug.startsWith("spec-") || c.made;
-  const imgs = [
-    ...(c.images || []).map((im) => (Array.isArray(im) ? { src: A(im[0]), caption: im[1] } : { src: A(im) })),
-    ...(c.imageUrls || []).map((src) => ({ src })),
-  ];
-  const figure = ({ src, caption }) => `<figure><img src="${src}" alt="${esc(caption || c.title)}" loading="lazy">${caption ? `<figcaption>${esc(caption)}</figcaption>` : ""}</figure>`;
-  const ordered = imgs.some((im) => im.caption);
-  const gallery = imgs.length ? `<div class="gallery${ordered ? " gallery-grid" : ""}${c.portrait ? " gallery-portrait" : ""}${c.wide ? " gallery-wide" : ""}">${imgs.map(figure).join("")}</div>` : "";
-  const video = c.video ? `<div class="embed"><iframe src="${c.video}" title="${esc(c.title)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>`
-    : c.mp4s ? `<div class="video-row">${c.mp4s.map(([n, cap]) => `<figure><div class="embed-vertical"><video src="assets/${n}.mp4" poster="${A(n)}" controls playsinline preload="none"></video></div><figcaption>${esc(cap)}</figcaption></figure>`).join("")}</div>`
-    : c.mp4 ? `<div class="embed-vertical"><video src="assets/${c.mp4}.mp4" poster="${A(c.mp4)}" controls playsinline preload="none"></video></div>` : "";
-  // A campaign strip: the Reel next to its static pieces, all at the same height
-  const strip = c.strip && c.mp4 ? `<div class="strip">${[
-    `<figure style="--ar:0.5625"><video src="assets/${c.mp4}.mp4" poster="${A(c.mp4)}" controls playsinline preload="none"></video><figcaption>Reel</figcaption></figure>`,
-    ...imgs.map(({ src, caption }) => `<figure style="--ar:0.8"><img src="${src}" alt="${esc(caption || c.title)}" loading="lazy">${caption ? `<figcaption>${esc(caption)}</figcaption>` : ""}</figure>`),
-  ].join("")}</div>` : "";
-  const link = c.link ? `<a class="cta" href="${c.link.href}" target="_blank" rel="noopener">${esc(c.link.label)}</a>` : "";
-  const brief = c.brief ? `
-      <section class="brief" aria-label="${T("The brief", "El brief")}">
-        <h3>${T("The brief", "El brief")}</h3>
-        <dl>${c.brief.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
-      </section>` : "";
+  const spec = isSpec(c) || c.made;
+  const imgs = (c.images || []).map((im) => (Array.isArray(im) ? { name: im[0], caption: im[1] } : { name: im }));
+  const fig = ({ name, caption }) => `<figure style="--ar:${ratio(name, c)}"><img src="${A(name)}" alt="${esc(caption || c.title)}" loading="lazy" data-zoom>${caption ? `<figcaption>${esc(caption)}</figcaption>` : ""}</figure>`;
+  const videoFig = (n, cap) => `<figure style="--ar:0.5625"><video src="assets/${n}.mp4" poster="${A(n)}" controls playsinline preload="none"></video><figcaption>${esc(cap)}</figcaption></figure>`;
+  const label = (en, es) => `<h2 class="label">${T(en, es)}</h2>`;
+  const brief = c.brief ? `${label("The brief", "El brief")}<dl class="brief">${c.brief.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>` : "";
+
+  // What opens the case: a campaign strip, the hooks next to their brief, a film or the diagram
+  const media = c.strip && c.mp4 ? `<div class="jrow strip">${videoFig(c.mp4, "Reel")}${imgs.map(fig).join("")}</div><section class="brief-row">${brief}</section>`
+    : c.mp4s ? `<div class="hooks"><div class="hooks-videos">${c.mp4s.map(([n, cap]) => videoFig(n, cap)).join("")}</div><section class="hooks-brief">${brief}</section></div>`
+    : c.video ? `<div class="embed"><iframe src="${c.video}" title="${esc(c.title)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>`
+    : c.flow ? flowDiagram() : "";
+
+  // Statics as justified rows: every row fills the width and nothing is cropped
+  let rows = "";
+  if (!c.strip && imgs.length) {
+    const rest = imgs.slice();
+    const sizes = (c.rows || []).slice();
+    while (rest.length) rows += `<div class="jrow">${rest.splice(0, sizes.shift() || 3).map(fig).join("")}</div>`;
+  }
+
   // Spec cases keep their production notes apart from the strategy
-  const body = spec ? c.body.slice(0, -1) : c.body;
-  const made = spec ? `<p class="made"><b>${T("How it was made", "Cómo se hizo")}</b>${esc(c.body[c.body.length - 1])}</p>` : "";
+  const paras = spec ? c.body.slice(0, -1) : c.body;
+  const isResult = (p, k) => !spec && k === paras.length - 1 && p.length < 90;
+  const idea = `<div class="idea">${label("The idea", "La idea")}<p>${esc(c.insight)}</p></div>`;
+  const done = `<div class="done">${label("What was done", "Qué se hizo")}${paras.map((p, k) => `<p${isResult(p, k) ? ' class="result"' : ""}>${esc(p)}</p>`).join("")}</div>`;
+  const made = spec ? `<div class="made">${label("How it was made", "Cómo se hizo")}<p>${esc(c.body[c.body.length - 1])}</p></div>` : "";
+  const body = rows
+    ? `<div class="case-body with-gallery${paras.join("").length > 900 ? " is-long" : ""}"><div class="case-col">${idea}${done}${made}</div><div class="case-col">${rows}</div></div>`
+    : `<div class="case-body"><div class="case-col">${idea}${made}</div><div class="case-col">${done}</div></div>`;
 
   return `
     <article class="view">
-      <a class="back" href="#/work">${T("← All work", "← Todo el trabajo")}</a>
-      <header class="case-hero">
-        <h1 class="display">${esc(c.title)}</h1>
-        <dl class="case-facts">
-          <div><dt>${T("Client", "Cliente")}</dt><dd>${esc(c.client)}</dd></div>
-          <div><dt>${T("Side", "Rol")}</dt><dd>${esc(c.side)}</dd></div>
-          <div><dt>${T("Year", "Año")}</dt><dd>${c.year}</dd></div>
-          <div class="big"><dt>${esc(c.metricLabel)}</dt><dd>${esc(c.metric)}</dd></div>
-        </dl>
+      <header class="mast dark">
+        <div class="wrap">
+          <a class="back" href="#/work">${T("← All work", "← Todo el trabajo")}</a>
+          <div class="mast-grid">
+            <div>
+              <p class="eyebrow">${esc(c.client)} · ${esc(c.side)} · ${c.year}</p>
+              <h1 class="display">${esc(c.title)}</h1>
+            </div>
+            <p class="mast-metric"><b>${esc(c.metric)}</b><span>${esc(c.metricLabel)}</span></p>
+          </div>
+        </div>
       </header>
-      ${strip || video}${brief}
-      <div class="case-body${spec ? " is-spec" : ""}">
-        <div class="insight-card"><h3>${T("The idea", "La idea")}</h3><p class="insight">${esc(c.insight)}</p></div>
-        <div><h3>${T("What was done", "Qué se hizo")}</h3>${body.map((p) => `<p>${esc(p)}</p>`).join("")}${made}</div>
-      </div>
-      ${link}${strip ? "" : gallery}
-      <a class="next-case" href="#/work/${next.slug}"><span>${T("Next case", "Siguiente caso")}</span><b>${esc(next.title)} →</b></a>
+      <div class="case"><div class="wrap">${media}${body}</div></div>
+      <a class="next-case" href="#/work/${next.slug}">
+        <div class="wrap"><span class="label">${T("Next case", "Siguiente caso")} · ${esc(next.client)}</span><b>${esc(next.title)} <i aria-hidden="true">→</i></b></div>
+      </a>
     </article>`;
 }
 
 function aboutView() {
   const job = (b, span, p) => `<li><b>${b}</b><span>${span}</span><p>${p}</p></li>`;
+  const chips = (list) => `<ul class="chips">${list.map((x) => `<li>${x}</li>`).join("")}</ul>`;
   return `
-    <section class="view">
-      <div class="hero">
-        <p class="eyebrow">${T("About", "Perfil")}</p>
-        <h1 class="display">${T(
-          '<span class="line">Agency craft.</span><span class="line"><em>Client</em> accountability.</span>',
-          '<span class="line">Oficio de agencia.</span><span class="line">Responsabilidad de <em>cliente</em>.</span>')}</h1>
-      </div>
-      <div class="about-grid">
-        <h2>${T("Profile", "Perfil")}</h2>
-        <div>
-          <p class="lead">${T(
-            "Every piece I brief has one objective, which keeps feedback honest and fast. When something is not working, I explain the objective and the reason, not just the fix. That is why I am usually the one asked to lead big campaigns, crisis messages and the work with agencies. Along the way I automate whatever slows the team down, so the next round starts sooner.",
-            "Cada pieza que briefeo tiene un solo objetivo, y eso mantiene el feedback honesto y rápido. Cuando algo no funciona, explico el objetivo y la razón, no solo el arreglo. Por eso suelo ser a quien le piden liderar las campañas grandes, los mensajes de crisis y el trabajo con agencias. En el camino automatizo lo que frena al equipo, para que la siguiente ronda empiece antes.")}</p>
+    <div class="view">
+      <header class="mast dark">
+        <div class="wrap about-mast">
+          <div>
+            <p class="eyebrow">${T("About", "Perfil")}</p>
+            <h1 class="display">${T(
+              "<span>Agency craft.</span> <span><em>Client</em> accountability.</span>",
+              "<span>Oficio de agencia.</span> <span>Responsabilidad de <span class=nb><em>cliente</em>.</span></span>")}</h1>
+          </div>
+          <div>
+            <p class="lead">${T(
+              "Every piece I brief has one objective, which keeps feedback honest and fast. When something is not working, I explain the objective and the reason, not just the fix. That is why I am usually the one asked to lead big campaigns, crisis messages and the work with agencies. Along the way I automate whatever slows the team down, so the next round starts sooner.",
+              "Cada pieza que briefeo tiene un solo objetivo, y eso mantiene el feedback honesto y rápido. Cuando algo no funciona, explico el objetivo y la razón, no solo el arreglo. Por eso suelo ser a quien le piden liderar las campañas grandes, los mensajes de crisis y el trabajo con agencias. En el camino automatizo lo que frena al equipo, para que la siguiente ronda empiece antes.")}</p>
+            <ul class="facts">
+              <li>${T("Lima, Peru (GMT-5)", "Lima, Perú (GMT-5)")}</li>
+              <li>${T("English C1 (Cambridge CAE)", "Inglés C1 (Cambridge CAE)")}</li>
+              <li>${T("Spanish, native", "Español nativo")}</li>
+            </ul>
+          </div>
         </div>
-      </div>
-      <div class="about-grid">
-        <h2>${T("Experience", "Experiencia")}</h2>
-        <ul class="timeline">
-          ${job("UCAL · Communications Coordinator, Marketing", T("2026 – Present", "2026 – Actualidad"), T(
-            "In charge of all external communications: paid digital ads, organic content, OOH and press. AI production, UGC creators and results presented to the CEO and board.",
-            "A cargo de toda la comunicación externa: pauta digital, contenido orgánico, OOH y prensa. Producción con IA, creadores UGC y resultados presentados al CEO y al directorio."))}
-          ${job("VML · Senior Data Strategist", "2025 – 2026", T(
-            "Brand and communication strategy for Santander Consumer Peru, Cementos Sol and izipay, with data-driven insights so creative teams worked toward each client's business objective. Trained 100+ people in applied AI.",
-            "Estrategia de marca y de comunicación para Santander Consumer Perú, Cementos Sol e izipay, con insights basados en datos para que los equipos creativos trabajaran hacia el objetivo de negocio de cada cliente. Capacitación en IA aplicada a más de 100 personas."))}
-          ${job("VML · Performance Lead", "2024 – 2025", T(
-            "Movistar Peru's Creative Excellence program: CTR +45%, CPC −30%.",
-            "Programa Creative Excellence de Movistar Perú: CTR +45%, CPC −30%."))}
-          ${job("VML · Senior Copywriter", "2023 – 2024", T(
-            "izipay lead generation: cost per lead −40%, leads +17%. Effie Gold, Silver and Bronze. Cannes Lions Bronze for AWS &amp; Slalom.",
-            "Generación de leads para izipay: costo por lead −40%, leads +17%. Effie Oro, Plata y Bronce. Cannes Lions Bronce para AWS &amp; Slalom."))}
-          ${job("VML · Senior Content Manager", "2022 – 2023", T(
-            "Cementos Pacasmayo, Viru and Kulhaus, plus consumer electronics: construction, agro-export, retail and consumer tech.",
-            "Cementos Pacasmayo, Viru y Kulhaus, además de tecnología de consumo: construcción, agroexportación, retail y tecnología."))}
-          ${job("Fiverr · Creative Copywriter", "2016 – 2022", T(
-            "English-language copy for international clients.",
-            "Copy en inglés para clientes internacionales."))}
-        </ul>
-      </div>
-      <div class="about-grid">
-        <h2>${T("Recognition", "Premios")}</h2>
-        <ul class="timeline">
-          ${job(T("Cannes Lions · Bronze, Innovation", "Cannes Lions · Bronce, Innovación"), "2024", 'AWS &amp; Slalom, "Vanishing Emails".')}
-          ${job(T("Effie Awards · Gold, Silver and Bronze", "Effie Awards · Oro, Plata y Bronce"), "2024", 'izipay, "Con izipay recibes el dinero de tus ventas En One".')}
-        </ul>
-      </div>
-      <div class="about-grid">
-        <h2>${T("Also", "Además")}</h2>
-        <ul class="timeline">
-          ${job(T("Effie Awards case writer", "Redacción de casos Effie"), "VML", T(
-            "Entries for Nestlé, izipay and UTP: each campaign distilled into its strongest results, and why it worked.",
-            "Casos para Nestlé, izipay y UTP: cada campaña reducida a sus resultados más fuertes y a por qué funcionó."))}
-          ${job("The Future 100", "VML", T(
-            "Research and writing for The Future 100, VML's annual trends report.",
-            "Investigación y redacción para The Future 100, el reporte anual de tendencias de VML."))}
-          ${job(T("AI workshops", "Talleres de IA"), T("2024 – Present", "2024 – Actualidad"), T(
-            "Practical generative AI workshops for teams at Nestlé, Interbank, Intercorp, La Rambla, La Tinka, PUCP and WPP.",
-            "Talleres prácticos de IA generativa para equipos de Nestlé, Interbank, Intercorp, La Rambla, La Tinka, PUCP y WPP."))}
-        </ul>
-      </div>
-      <div class="about-grid">
-        <h2>${T("Toolkit", "Herramientas")}</h2>
-        <div>
-          <p class="skill-label">${T("Strategy &amp; performance", "Estrategia y performance")}</p>
-          <ul class="chips"><li>${T("Creative briefs", "Briefs creativos")}</li><li>${T("Angle &amp; hook research", "Investigación de ángulos y ganchos")}</li><li>Meta Ad Library</li><li>${T("A/B testing", "Pruebas A/B")}</li><li>Meta Ads Manager</li><li>TikTok Ads Manager</li><li>Google Ads</li><li>Social listening</li></ul>
-          <p class="skill-label">${T("AI &amp; production", "IA y producción")}</p>
-          <ul class="chips"><li>ChatGPT</li><li>Claude</li><li>Gemini</li><li>Perplexity</li><li>Midjourney</li><li>Nano Banana</li><li>Higgsfield</li><li>Google Flow</li><li>Veo 3</li><li>Kling</li><li>ElevenLabs</li><li>Canva</li><li>CapCut</li><li>Premiere Pro</li><li>Remotion</li><li>Lovable</li><li>Apps Script</li></ul>
-          <p class="skill-label">${T("Languages", "Idiomas")}</p>
-          <ul class="chips"><li>${T("English (C1, Cambridge CAE)", "Inglés (C1, Cambridge CAE)")}</li><li>${T("Spanish (native)", "Español (nativo)")}</li></ul>
+      </header>
+      <section class="sec">
+        <div class="wrap about-cols">
+          <div class="block">
+            <h2 class="label">${T("Experience", "Experiencia")}</h2>
+            <ul class="timeline">
+              ${job("UCAL · Communications Coordinator, Marketing", T("2026 – Present", "2026 – Actualidad"), T(
+                "In charge of all external communications: paid digital ads, organic content, OOH and press. AI production, UGC creators and results presented to the CEO and board.",
+                "A cargo de toda la comunicación externa: pauta digital, contenido orgánico, OOH y prensa. Producción con IA, creadores UGC y resultados presentados al CEO y al directorio."))}
+              ${job("VML · Senior Data Strategist", "2025 – 2026", T(
+                "Brand and communication strategy for Santander Consumer Peru, Cementos Sol and izipay, with data-driven insights so creative teams worked toward each client's business objective. Trained 100+ people in applied AI.",
+                "Estrategia de marca y de comunicación para Santander Consumer Perú, Cementos Sol e izipay, con insights basados en datos para que los equipos creativos trabajaran hacia el objetivo de negocio de cada cliente. Capacitación en IA aplicada a más de 100 personas."))}
+              ${job("VML · Performance Lead", "2024 – 2025", T(
+                "Movistar Peru's Creative Excellence program: CTR +45%, CPC −30%.",
+                "Programa Creative Excellence de Movistar Perú: CTR +45%, CPC −30%."))}
+              ${job("VML · Senior Copywriter", "2023 – 2024", T(
+                "izipay lead generation: cost per lead −40%, leads +17%. Effie Gold, Silver and Bronze. Cannes Lions Bronze for AWS &amp; Slalom.",
+                "Generación de leads para izipay: costo por lead −40%, leads +17%. Effie Oro, Plata y Bronce. Cannes Lions Bronce para AWS &amp; Slalom."))}
+              ${job("VML · Senior Content Manager", "2022 – 2023", T(
+                "Content for Cementos Pacasmayo, Viru and Kulhaus, plus a consumer electronics brand: construction, agro-export, retail and consumer tech.",
+                "Contenido para Cementos Pacasmayo, Viru y Kulhaus, además de una marca de tecnología de consumo: construcción, agroexportación, retail y tecnología."))}
+              ${job("Fiverr · Creative Copywriter", "2016 – 2022", T(
+                "English-language copy for international clients.",
+                "Copy en inglés para clientes internacionales."))}
+            </ul>
+          </div>
+          <div>
+            <div class="block">
+              <h2 class="label">${T("Recognition", "Premios")}</h2>
+              <ul class="timeline">
+                ${job(T("Cannes Lions · Bronze, Innovation", "Cannes Lions · Bronce, Innovación"), "2024", 'AWS &amp; Slalom, "Vanishing Emails".')}
+                ${job(T("Effie Awards · Gold, Silver and Bronze", "Effie Awards · Oro, Plata y Bronce"), "2024", 'izipay, "Con izipay recibes el dinero de tus ventas En One".')}
+              </ul>
+            </div>
+            <div class="block">
+              <h2 class="label">${T("Also", "Además")}</h2>
+              <ul class="timeline">
+                ${job(T("Effie Awards case writer", "Redacción de casos Effie"), "VML", T(
+                  "Entries for Nestlé, izipay and UTP: each campaign distilled into its strongest results, and why it worked.",
+                  "Casos para Nestlé, izipay y UTP: cada campaña reducida a sus resultados más fuertes y a por qué funcionó."))}
+                ${job("The Future 100", "VML", T(
+                  "Research and writing for The Future 100, VML's annual trends report.",
+                  "Investigación y redacción para The Future 100, el reporte anual de tendencias de VML."))}
+                ${job(T("AI workshops", "Talleres de IA"), T("2024 – Present", "2024 – Actualidad"), T(
+                  "Practical generative AI workshops for teams at Nestlé, Interbank, Intercorp, La Rambla, La Tinka, PUCP and WPP.",
+                  "Talleres prácticos de IA generativa para equipos de Nestlé, Interbank, Intercorp, La Rambla, La Tinka, PUCP y WPP."))}
+              </ul>
+            </div>
+            <div class="block">
+              <h2 class="label">${T("Education", "Educación")}</h2>
+              <ul class="timeline">${job(T("Bachelor's Degree in Communication Sciences", "Bachiller en Ciencias de la Comunicación"), "2021", "Universidad de Lima")}</ul>
+            </div>
+          </div>
         </div>
-      </div>
-      <div class="about-grid">
-        <h2>${T("Education", "Educación")}</h2>
-        <ul class="timeline">${job(T("Bachelor's Degree in Communication Sciences", "Bachiller en Ciencias de la Comunicación"), "2021", "Universidad de Lima")}</ul>
-      </div>
-    </section>`;
+      </section>
+      <section class="sec wash">
+        <div class="wrap">
+          <div class="sec-head"><h2>${T("Toolkit", "Herramientas")}</h2></div>
+          <div class="toolkit">
+            <div><h3 class="label">${T("Strategy &amp; performance", "Estrategia y performance")}</h3>
+              ${chips([T("Creative briefs", "Briefs creativos"), T("Angle &amp; hook research", "Investigación de ángulos y ganchos"), "Meta Ad Library", T("A/B testing", "Pruebas A/B"), "Meta Ads Manager", "TikTok Ads Manager", "Google Ads", "Social listening"])}</div>
+            <div><h3 class="label">${T("AI &amp; production", "IA y producción")}</h3>
+              ${chips(["ChatGPT", "Claude", "Gemini", "Perplexity", "Midjourney", "Nano Banana", "Higgsfield", "Google Flow", "Veo 3", "Kling", "ElevenLabs", "Canva", "CapCut", "Premiere Pro", "Remotion", "Lovable", "Apps Script"])}</div>
+          </div>
+        </div>
+      </section>
+    </div>`;
 }
+
+const contactLinks = () => `
+  <a href="mailto:${MAIL}"><b>${MAIL}</b><span>${T("Email", "Correo")}</span></a>
+  <a href="${LINKEDIN}" target="_blank" rel="noopener"><b>LinkedIn</b><span>${T("Profile ↗", "Perfil ↗")}</span></a>
+  <a href="${CV}" target="_blank" rel="noopener"><b>CV</b><span>PDF ↓</span></a>`;
 
 function contactView() {
   return `
-    <section class="view contact band">
-      <p class="eyebrow">${T("Contact", "Contacto")}</p>
-      <h1 class="display">${T("Let's make ads that <em>earn</em> their budget.", "Hagamos anuncios que <em>se ganen</em> su presupuesto.")}</h1>
-      <div class="contact-links">
-        <a href="mailto:scbrake98@gmail.com">scbrake98@gmail.com<span>${T("Email", "Correo")}</span></a>
-        <a href="https://www.linkedin.com/in/sebastian-carrillo-brake-a62b37145" target="_blank" rel="noopener">LinkedIn<span>${T("Profile ↗", "Perfil ↗")}</span></a>
-        <a href="${BEHANCE}" target="_blank" rel="noopener">Behance<span>${T("Earlier work ↗", "Trabajo anterior ↗")}</span></a>
+    <section class="view contact dark">
+      <div class="wrap contact-grid">
+        <div>
+          <p class="eyebrow">${T("Contact", "Contacto")}</p>
+          <h1 class="display">${T("Let's make ads that <em>earn</em> their budget.", "Hagamos anuncios que <em>se ganen</em> su presupuesto.")}</h1>
+        </div>
+        <div class="contact-links">
+          ${contactLinks()}
+          <a href="${BEHANCE}" target="_blank" rel="noopener"><b>Behance</b><span>${T("Earlier work ↗", "Trabajo anterior ↗")}</span></a>
+        </div>
       </div>
     </section>`;
 }
 
+// Footer: the invitation to talk on every page but Contact, where it would repeat the page
+function footer(tab) {
+  const cta = tab === "contact" ? "" : `
+      <div class="foot-cta">
+        <p class="display">${T("Let's make ads that <em>earn</em> their budget.", "Hagamos anuncios que <em>se ganen</em> su presupuesto.")}</p>
+        <div class="contact-links">${contactLinks()}</div>
+      </div>`;
+  foot.innerHTML = `
+    <div class="wrap">${cta}
+      <div class="foot-base"><span>${NAME} · Creative Strategist</span><span>${T("Lima, Peru (GMT-5)", "Lima, Perú (GMT-5)")}</span></div>
+    </div>`;
+}
+
 // Text that lives in index.html rather than in a view
-function chrome() {
+function chrome(tab, slug) {
   document.documentElement.lang = LANG;
-  document.title = T("Sebastian Carrillo Brake · Creative Strategist", "Sebastian Carrillo Brake · Creative Strategist");
+  const c = slug && CASES.find((x) => x.slug === slug);
+  const page = c ? loc(c).title : tab === "about" ? T("About", "Perfil") : tab === "contact" ? T("Contact", "Contacto") : "";
+  document.title = `${page ? page + " · " : ""}${NAME} · Creative Strategist`;
   const labels = { work: T("Work", "Trabajo"), about: T("About", "Perfil"), contact: T("Contact", "Contacto") };
-  document.querySelectorAll(".tabs a").forEach((a) => { a.textContent = labels[a.dataset.tab]; });
+  document.querySelectorAll(".tabs a").forEach((a) => {
+    a.textContent = labels[a.dataset.tab];
+    const on = a.dataset.tab === tab;
+    a.classList.toggle("active", on);
+    if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+  });
   document.querySelectorAll(".lang button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.lang === LANG)));
-  document.querySelector(".site-footer span").textContent = T("Sebastian Carrillo Brake · Creative Strategist · Lima, Peru (GMT-5)", "Sebastian Carrillo Brake · Creative Strategist · Lima, Perú (GMT-5)");
-  document.querySelector(".lightbox-close").textContent = T("Close", "Cerrar");
+  document.querySelector(".skip").textContent = T("Skip to content", "Saltar al contenido");
+  footer(tab);
 }
 
 // Spec loops play only while on screen, and never for people who prefer reduced motion
@@ -681,12 +770,22 @@ function watchLoops() {
   document.querySelectorAll("video.loop").forEach((v) => io.observe(v));
 }
 
+// Going back to a page returns to where the reader left it; following a link starts at the top
+const seen = {};
+let here = location.hash || "#/work";
+let followed = false;
+if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+
 function render(keepScroll) {
-  const [, tab = "work", slug] = (location.hash || "#/work").split("/");
-  chrome();
+  const hash = location.hash || "#/work";
+  const [, part = "work", slug] = hash.split("/");
+  const tab = ["about", "contact"].includes(part) ? part : "work";
+  const back = !followed && seen[hash];
+  chrome(tab, tab === "work" ? slug : null);
   app.innerHTML = tab === "about" ? aboutView() : tab === "contact" ? contactView() : slug ? caseView(slug) : workView();
-  document.querySelectorAll(".tabs a").forEach((a) => a.classList.toggle("active", a.dataset.tab === (["about", "contact"].includes(tab) ? tab : "work")));
-  if (keepScroll !== true) window.scrollTo(0, 0);
+  here = hash;
+  if (keepScroll !== true) window.scrollTo({ top: back || 0, behavior: "instant" });
+  followed = false;
   watchLoops();
 }
 
@@ -699,24 +798,65 @@ document.querySelector(".lang").addEventListener("click", (e) => {
   render(true);
 });
 
-// Smooth-scroll buttons that point at an in-page section, not a route
 document.addEventListener("click", (e) => {
-  const a = e.target.closest("[data-scroll]");
-  if (!a) return;
-  e.preventDefault();
-  document.getElementById(a.dataset.scroll)?.scrollIntoView({ behavior: "smooth" });
+  // Buttons that point at a section of the page, not a route
+  const s = e.target.closest("[data-scroll]");
+  if (s) {
+    e.preventDefault();
+    document.getElementById(s.dataset.scroll)?.scrollIntoView({ behavior: calm ? "auto" : "smooth" });
+    return;
+  }
+  if (e.target.closest('a[href^="#/"]')) followed = true;
 });
 
-// Lightbox for gallery images
+// Only one ad plays at a time
+document.addEventListener("play", (e) => {
+  if (!e.target.matches?.("video[controls]")) return;
+  document.querySelectorAll("video[controls]").forEach((v) => { if (v !== e.target) v.pause(); });
+}, true);
+
+// Lightbox: every static on the page, with arrows to move between them
 const lb = document.getElementById("lightbox");
+const lbImg = lb.querySelector("img");
+const lbCap = lb.querySelector("figcaption");
+let shots = [], at = 0, opener = null;
+function show(n) {
+  at = (n + shots.length) % shots.length;
+  lbImg.src = shots[at].src;
+  lbImg.alt = shots[at].alt;
+  const cap = shots[at].closest("figure")?.querySelector("figcaption")?.textContent || "";
+  lbCap.textContent = shots.length > 1 ? `${at + 1} / ${shots.length}${cap ? " · " + cap : ""}` : cap;
+}
+function closeLb() {
+  lb.hidden = true;
+  document.body.classList.remove("locked");
+  opener?.focus?.();
+}
 app.addEventListener("click", (e) => {
-  const img = e.target.closest(".gallery img, .strip img");
+  const img = e.target.closest("img[data-zoom]");
   if (!img) return;
-  lb.querySelector("img").src = img.src;
+  shots = [...app.querySelectorAll("img[data-zoom]")];
+  opener = document.activeElement;
+  lb.classList.toggle("single", shots.length < 2);
+  lb.querySelector(".lb-close").textContent = T("Close", "Cerrar");
+  show(shots.indexOf(img));
   lb.hidden = false;
+  document.body.classList.add("locked");
+  lb.querySelector(".lb-close").focus();
 });
-lb.addEventListener("click", () => { lb.hidden = true; });
-document.addEventListener("keydown", (e) => { if (e.key === "Escape") lb.hidden = true; });
+lb.addEventListener("click", (e) => {
+  const b = e.target.closest("[data-step]");
+  if (b) show(at + Number(b.dataset.step));
+  else if (e.target !== lbImg) closeLb();
+});
+document.addEventListener("keydown", (e) => {
+  if (lb.hidden) return;
+  if (e.key === "Escape") closeLb();
+  if (e.key === "ArrowRight") show(at + 1);
+  if (e.key === "ArrowLeft") show(at - 1);
+});
 
+// Remember where each page was left, ignoring the jump that a new page causes
+window.addEventListener("scroll", () => { if ((location.hash || "#/work") === here) seen[here] = window.scrollY; }, { passive: true });
 window.addEventListener("hashchange", () => render());
 render();
