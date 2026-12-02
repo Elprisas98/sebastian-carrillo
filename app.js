@@ -468,7 +468,6 @@ const foot = document.getElementById("footer");
 const NAME = "Sebastian Carrillo Brake";
 const MAIL = "scbrake98@gmail.com";
 const LINKEDIN = "https://www.linkedin.com/in/sebastian-carrillo-brake-a62b37145";
-const CV = "assets/cv-sebastian-carrillo-brake.pdf";
 const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const thumbSrc = (c) => c.thumbUrl || A(c.thumb);
 const isSpec = (c) => c.slug.startsWith("spec-");
@@ -524,7 +523,6 @@ function workView() {
                 "Una idea que le importe a alguien que nunca oyó de la marca, dicha simple. Después, los resultados deciden la siguiente ronda. En agencia, en VML, para Movistar e izipay. En marca, en UCAL, a cargo de las campañas y las agencias.")}</p>
               <div class="actions">
                 <a class="btn btn-primary" href="#cases" data-scroll="cases">${T("See the work", "Ver el trabajo")} <span aria-hidden="true">↓</span></a>
-                <a class="btn btn-ghost" href="${CV}" target="_blank" rel="noopener">${T("Download CV", "Descargar CV")}</a>
                 <a class="btn btn-ghost" href="${LINKEDIN}" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
               </div>
             </div>
@@ -751,8 +749,7 @@ function aboutView() {
 
 const contactLinks = () => `
   <a href="mailto:${MAIL}"><b>${MAIL}</b><span>${T("Email", "Correo")}</span></a>
-  <a href="${LINKEDIN}" target="_blank" rel="noopener"><b>LinkedIn</b><span>${T("Profile ↗", "Perfil ↗")}</span></a>
-  <a href="${CV}" target="_blank" rel="noopener"><b>CV</b><span>PDF ↓</span></a>`;
+  <a href="${LINKEDIN}" target="_blank" rel="noopener"><b>LinkedIn</b><span>${T("Profile ↗", "Perfil ↗")}</span></a>`;
 
 function contactView() {
   return `
