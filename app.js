@@ -230,19 +230,17 @@ const CASES = [
     body: [
       "Led Movistar Peru's Creative Excellence program across home internet, mobile plans and devices, with ads that drove purchases in Movistar's online store. Static and carousel ads were compared by CTR, clicks, engagement rate and impressions.",
       "Putting the price up front only worked for mobile plans. The difference was the reference point: someone switching operators compares the full price with their current bill, while an existing customer only weighs what they would add to it.",
-      "So the price changed shape with the ask. The full price, kept low, when the ask was to switch. For customers adding a line, two shapes: only the difference, or the combined price of fiber and line. And a bundle price with a time frame for Movistar Total.",
+      "So the price changed shape with the ask. The full price, kept low, when the ask was to switch. Only the difference when the ask was to add a line.",
       "Testing also confirmed that percentage discounts performed better on lower-priced plans and fixed-amount discounts on higher-priced devices, measured on both ad and sales metrics. Designers were briefed with insights rather than raw figures, each piece with one clear objective.",
       "Paid social CTR rose by 45% and CPC fell by 30%.",
     ],
     images: [
       ["movistar-chip-plan", "Switch: the full price, kept low"],
       ["movistar-duo-plus-20", "Add a line: only the difference"],
-      ["movistar-fiber-plus-mobile", "Complete the bundle: the combined price"],
-      ["movistar-total-149", "Bundle: a price with a time frame"],
       ["movistar-plan-50", "Lower-priced plan: a percentage"],
       ["movistar-device-300", "Device: a fixed amount"],
     ],
-    rows: [2, 2, 2],
+    rows: [2, 2],
   },
   {
     slug: "aws-vanishing-emails",
@@ -435,11 +433,11 @@ const ES = {
     body: [
       "Liderazgo del programa Creative Excellence de Movistar Perú para internet hogar, planes móviles y equipos, con anuncios que llevaban a comprar en la tienda online de Movistar. Los estáticos y carruseles se comparaban por CTR, clics, tasa de engagement e impresiones.",
       "Poner el precio adelante solo funcionaba en planes móviles. La diferencia era el punto de referencia: quien cambia de operador compara el precio completo con su recibo actual, mientras que un cliente actual solo evalúa cuánto le sumaría.",
-      "Entonces el precio cambió de forma según el pedido. El precio completo, bajo, cuando el pedido era cambiarse. Para el cliente que suma una línea, dos formas: solo la diferencia o el precio combinado de fibra y línea. Y un precio de paquete con plazo para Movistar Total.",
+      "Entonces el precio cambió de forma según el pedido. El precio completo, bajo, cuando el pedido era cambiarse. Solo la diferencia cuando el pedido era sumar una línea.",
       "Las pruebas también confirmaron que los descuentos en porcentaje rendían mejor en planes de menor precio y los descuentos en monto fijo en equipos de mayor precio, medido tanto en métricas de anuncios como de ventas. Los diseñadores recibían briefs con insights en lugar de cifras, y cada pieza tenía un solo objetivo.",
       "El CTR en paid social subió 45% y el CPC bajó 30%.",
     ],
-    captions: ["Cambiarse: el precio completo, bajo", "Sumar una línea: solo la diferencia", "Completar el paquete: el precio combinado", "Paquete: un precio con plazo", "Plan de menor precio: porcentaje", "Equipo: monto fijo"],
+    captions: ["Cambiarse: el precio completo, bajo", "Sumar una línea: solo la diferencia", "Plan de menor precio: porcentaje", "Equipo: monto fijo"],
   },
   "aws-vanishing-emails": {
     side: "Agencia · VML", metric: "Bronce", metricLabel: "Cannes Lions, Innovación",
